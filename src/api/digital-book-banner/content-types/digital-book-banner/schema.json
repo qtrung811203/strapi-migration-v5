@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "digital_book_banners",
+  "info": {
+    "singularName": "digital-book-banner",
+    "pluralName": "digital-book-banners",
+    "displayName": "Digital Book Banner"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "banner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "layout.banner"
+    }
+  }
+}

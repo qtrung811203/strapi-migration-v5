@@ -1,0 +1,40 @@
+{
+  "name": "onboard-be-210725",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A Strapi application",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi",
+    "deploy": "strapi deploy"
+  },
+  "dependencies": {
+    "@ckeditor/strapi-plugin-ckeditor": "0.x.x",
+    "@strapi/plugin-cloud": "4.26.0",
+    "@strapi/plugin-i18n": "4.26.0",
+    "@strapi/plugin-users-permissions": "4.26.0",
+    "@strapi/strapi": "4.26.0",
+    "better-sqlite3": "8.6.0",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.15.3",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "5.3.4",
+    "strapi-plugin-navigation": "^2.5.6",
+    "styled-components": "5.3.3"
+  },
+  "author": {
+    "name": "A Strapi developer"
+  },
+  "strapi": {
+    "uuid": "b1df5c98-1c4b-4c40-ba0e-0ddcbe1109d9"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=20.x.x",
+    "npm": ">=6.0.0"
+  },
+  "license": "MIT",
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "book_contents",
+  "info": {
+    "singularName": "book-content",
+    "pluralName": "book-contents",
+    "displayName": "Book content",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "content": {
+      "type": "customField",
+      "options": {
+        "output": "HTML",
+        "licenseKey": "eyJhbGciOiJFUzI1NiJ9.eyJleHAiOjE3NjQyMDE1OTksImp0aSI6IjQ5ZmQyNzNlLWM3MzUtNDE4ZS1hYzc5LWE2ZTY3ZTE5OTliYiIsInVzYWdlRW5kcG9pbnQiOiJodHRwczovL3Byb3h5LWV2ZW50LmNrZWRpdG9yLmNvbSIsImRpc3RyaWJ1dGlvbkNoYW5uZWwiOlsiY2xvdWQiLCJkcnVwYWwiLCJzaCJdLCJ3aGl0ZUxhYmVsIjp0cnVlLCJsaWNlbnNlVHlwZSI6InRyaWFsIiwiZmVhdHVyZXMiOlsiKiJdLCJ2YyI6ImZhYjBiYTVkIn0.Owd9CaB3dxQrm4eO-WiknAsWznZ075RwZw_dmK4Yg_puHzcMdLX3fTros_2pqLgbdmIfkgHRAwywQNqe8LbFuA",
+        "preset": "rich"
+      },
+      "customField": "plugin::ckeditor.CKEditor"
+    },
+    "book": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::digital-book.digital-book"
+    }
+  }
+}

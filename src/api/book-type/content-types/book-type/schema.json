@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "book_types",
+  "info": {
+    "singularName": "book-type",
+    "pluralName": "book-types",
+    "displayName": "Book Type"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    }
+  }
+}

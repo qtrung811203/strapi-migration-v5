@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "digital_books",
+  "info": {
+    "singularName": "digital-book",
+    "pluralName": "digital-books",
+    "displayName": "Digital Book",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "cover": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "isPremium": {
+      "type": "boolean"
+    },
+    "subject": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::subject.subject"
+    },
+    "class": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::class.class"
+    },
+    "book_type": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::book-type.book-type"
+    }
+  }
+}
